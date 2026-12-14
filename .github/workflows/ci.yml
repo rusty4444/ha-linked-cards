@@ -19,3 +19,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m py_compile custom_components/linked_cards/*.py
+      - run: python -m pip install pytest
+      - run: python -m pytest -q test/test_validation.py test/test_unload.py
